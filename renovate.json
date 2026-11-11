@@ -10,12 +10,6 @@
             "minimumReleaseAge": "1 days"
         },
         {
-            "matchDatasources": ["nuget"],
-            "postUpdateOptions": [
-                "dotnetWorkloadRestore"
-            ]
-        },
-        {
             "groupName": "all microsoft dependencies",
             "groupSlug": "all-microsoft",
             "labels": [
