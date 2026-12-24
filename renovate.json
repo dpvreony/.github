@@ -8,6 +8,10 @@
         {
             "matchDatasources": ["npm", "nuget"],
             "minimumReleaseAge": "1 days"
+            "statusCheckWhen": {
+              "artifactError": "always",
+              "mergeConfidence": "never"
+            }
         },
         {
             "groupName": "all microsoft dependencies",
