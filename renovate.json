@@ -216,6 +216,16 @@
             ]
         },
         {
+            "groupName": "all opentelemetry",
+            "groupSlug": "all-opentelemetry",
+            "labels": [
+                "dependencies"
+            ],
+            "matchPackageNames": [
+                "/^OpenTelemetry.*/"
+            ]
+        },
+        {
             "groupName": "all system commandline",
             "groupSlug": "all-system-commandline",
             "labels": [
